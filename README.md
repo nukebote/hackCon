@@ -1,4 +1,4 @@
-# これってなに？
+# guacamole
 
 Misskey用の[Aiベース](https://github.com/syuilo/ai)の日本語Botです。
 
@@ -58,5 +58,5 @@ Misskey用の[Aiベース](https://github.com/syuilo/ai)の日本語Botです。
 `npm install` して `npm run docker` すれば起動できます。<br>
 `docker-compose.yml` の `enable_mecab` を `0` にすると、MeCabをインストールしないようにもできます。（メモリが少ない環境など）
 
-#### 一部の機能にはフォントが必要です。NullcatChan!にはフォントは同梱されていないので、ご自身でフォントをインストールしてそのフォントを`font.ttf`という名前でインストールディレクトリに設置してください。
-#### NullcatChan!は記憶の保持にインメモリデータベースを使用しており、僕のインストールディレクトリに `memory.json` という名前で永続化されます。
+#### 一部の機能にはフォントが必要です。guacamole!にはフォントは同梱されていないので、ご自身でフォントをインストールしてそのフォントを`font.ttf`という名前でインストールディレクトリに設置してください。
+#### guacamole!は記憶の保持にインメモリデータベースを使用しており、僕のインストールディレクトリに `memory.json` という名前で永続化されます。
