@@ -1,4 +1,4 @@
-# guacamole
+# relly
 
 Misskey用の[Aiベース](https://github.com/syuilo/ai)の日本語Botです。
 
